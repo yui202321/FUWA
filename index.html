@@ -3,200 +3,263 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>雅王とらい（Gao-Try）ボイス音源 利用規約</title>
+<title>フワ（Fuwa）ボイス音源 利用規約</title>
+<meta name="claude:search" content="Terms of use for the Fuwa voicebank in Japanese, English, Russian and Chinese. Buttons switch the language.">
 <style>
-body {
-  margin: 0;
-  background: #fff;
-  color: #222;
-  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
-  font-size: 16px;
-  line-height: 1.85;
-}
-.wrap {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 40px 20px 80px;
-}
-h1 {
-  font-size: 26px;
-  line-height: 1.5;
-  margin: 0 0 12px;
-  padding-bottom: 12px;
-  border-bottom: 2px solid #222;
-}
-.meta { margin: 0 0 28px; font-size: 14px; color: #555; }
-.meta p { margin: 0; }
-h2 {
-  font-size: 18px;
-  margin: 40px 0 8px;
-  padding-bottom: 4px;
-  border-bottom: 1px solid #ccc;
-}
-p { margin: 0 0 12px; }
-ol { margin: 0 0 12px; padding-left: 1.8em; }
-li { margin-bottom: 6px; }
-.toc {
-  margin: 24px 0 0;
-  padding: 0;
-  list-style: none;
-  font-size: 15px;
-}
-.toc li { margin: 0; }
-.toc a { color: #1a55a3; }
-.summary {
-  margin: 28px 0 0;
-  padding: 16px 20px;
-  background: #faf6ef;
-  border-left: 4px solid #e8692a;
-  font-size: 15px;
-}
-.summary p { margin: 0 0 6px; }
-.summary ul { margin: 0; padding-left: 1.4em; }
-.summary li { margin-bottom: 2px; }
-.ok { color: #1f7a3a; font-weight: bold; }
-.ng { color: #c0392b; font-weight: bold; }
-.credit { margin: 0 0 12px 1em; }
-.sign { margin: 16px 0 0; font-size: 15px; }
-.sign p { margin: 0; }
-.links p { margin-bottom: 8px; }
-a { color: #1a55a3; }
-@media (max-width: 600px) {
-  .wrap { padding: 24px 16px 60px; }
-  h1 { font-size: 22px; }
-}
-@media print {
-  .wrap { max-width: none; padding: 0; }
-  a { color: #000; text-decoration: none; }
-  .summary { background: none; }
-}
+body{margin:0;background:#fff;color:#222;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;font-size:16px;line-height:1.85}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 80px}
+.langs{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-bottom:24px}
+.langs button{font:inherit;font-size:14px;padding:4px 14px;border:1px solid #888;border-radius:4px;background:#fff;color:#222;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#222;border-color:#222;color:#fff}
+.doc{display:none}.doc.on{display:block}
+.doc:lang(zh-CN){font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+.doc:lang(ru),.doc:lang(en){font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+h1{font-size:26px;line-height:1.5;margin:0 0 12px;padding-bottom:12px;border-bottom:2px solid #222}
+.meta{margin:0 0 28px;font-size:14px;color:#555;overflow-wrap:anywhere}.meta p{margin:0}
+h2{font-size:18px;margin:40px 0 8px;padding-bottom:4px;border-bottom:1px solid #ccc}
+p{margin:0 0 12px}ol{margin:0 0 12px;padding-left:1.8em}li{margin-bottom:6px}
+.toc{margin:24px 0 0;padding:0;list-style:none;font-size:15px}.toc li{margin:0}
+a{color:#1a55a3}
+.summary{margin:28px 0 0;padding:16px 20px;background:#faf6ef;border-left:4px solid #e8692a;font-size:15px}
+.summary p{margin:0 0 6px}.summary ul{margin:0;padding:0;list-style:none}
+.tag{font-weight:bold;margin-right:.7em}.ok{color:#1f7a3a}.ask{color:#9a5b00}.ng{color:#c0392b}
+@media(max-width:600px){.wrap{padding:16px 16px 60px}h1{font-size:22px}}
+@media print{.langs{display:none}.wrap{max-width:none;padding:0}a{color:#000;text-decoration:none}.summary{background:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-
-<h1>雅王とらい（Gao-Try）ボイス音源 利用規約</h1>
-
-<div class="meta">
-  <p>制定日：2026年12月18日</p>
-  <p>制定者：yui2024</p>
-  <p>キャラクターボイス：雅王とらい</p>
-</div>
-
-<p>本規約は、キャラクター「雅王とらい（がおうとらい / Gao-Try）」のボイス音源（以下「本音源」）の利用条件を定めるものです。本音源を購入、ダウンロード、または利用する場合、本規約に同意したものとします。</p>
-
-<div class="summary">
-  <p>かんたんまとめ（正式な条件は各条文をご確認ください）</p>
-  <ul>
-    <li><span class="ok">OK</span>：楽曲・動画の制作と公開、動画サイトやSNSへの投稿、投稿サイトでの通常の収益化</li>
-    <li><span class="ok">OK</span>：歌ってみた、オリジナル曲、ホラー・バトル・シリアスなど幅広い表現での利用</li>
-    <li><span class="ng">NG</span>：R-18（成人向け）コンテンツへの利用</li>
-    <li><span class="ng">NG</span>：音源データの再配布・転売・共有、AI学習への無断利用</li>
-    <li><span class="ng">NG</span>：雅王とらい本人の発言・歌唱であると誤解させる使い方</li>
-  </ul>
-</div>
-
-<ul class="toc">
-  <li><a href="#a1">第1条　利用条件</a></li>
-  <li><a href="#a2">第2条　許可される利用</a></li>
-  <li><a href="#a3">第3条　商用利用</a></li>
-  <li><a href="#a4">第4条　禁止事項</a></li>
-  <li><a href="#a5">第5条　クレジット表記</a></li>
-  <li><a href="#a6">第6条　権利について</a></li>
-  <li><a href="#a7">第7条　免責事項</a></li>
-  <li><a href="#a8">第8条　規約違反への対応</a></li>
-  <li><a href="#a9">第9条　規約の変更</a></li>
-  <li><a href="#a10">第10条　お問い合わせ</a></li>
-  <li><a href="#links">関連リンク</a></li>
+<nav class="langs" aria-label="Language">
+<button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+<button type="button" data-lang="en" aria-pressed="false">English</button>
+<button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+<button type="button" data-lang="zh" aria-pressed="false">中文</button>
+</nav>
+<div class="doc" id="doc-ja" lang="ja">
+<h1>フワ（Fuwa）ボイス音源 利用規約</h1>
+<div class="meta" data-l="ja"></div>
+<p>本規約は、キャラクター「フワ（Fuwa）」のボイス音源（以下「本音源」）の利用条件を定めるものです。本音源をダウンロードまたは利用する場合、本規約に同意したものとします。</p>
+<div class="summary"><p>かんたんまとめ（正式な条件は各条文をご確認ください）</p><ul>
+<li><span class="tag ok">OK</span>楽曲・動画の制作と公開、二次創作</li>
+<li><span class="tag ask">要許可</span>楽曲以外の商用利用（広告、コラボ、グッズ販売など）は、キャラクター作者の許可が必要</li>
+<li><span class="tag ng">NG</span>音楽生成AIなどの学習、声のクローン・声質変換への利用</li>
+<li><span class="tag ng">NG</span>NSFW、ヘイトの扇動、詐欺、違法行為などへの利用</li>
+<li><span class="tag ng">NG</span>有料版の音源ファイルの再アップロード・上書き録音・譲渡</li>
+</ul></div><ul class="toc">
+<li><a href="#ja-a1">第1条　利用条件</a></li>
+<li><a href="#ja-a2">第2条　許可される利用</a></li>
+<li><a href="#ja-a3">第3条　商用利用</a></li>
+<li><a href="#ja-a4">第4条　禁止事項</a></li>
+<li><a href="#ja-a5">第5条　クレジット表記</a></li>
+<li><a href="#ja-a6">第6条　権利について</a></li>
+<li><a href="#ja-a7">第7条　免責事項</a></li>
+<li><a href="#ja-a8">第8条　規約違反への対応</a></li>
+<li><a href="#ja-a9">第9条　規約の変更</a></li>
+<li><a href="#ja-a10">第10条　お問い合わせ</a></li>
 </ul>
-
-<h2 id="a1">第1条　利用条件</h2>
-<ol>
-  <li>本音源の利用には、対応ソフト「ARIA SVS 3.0 NEXT」が必要です。</li>
-  <li>ARIA SVS本体は本音源に含まれません。別途入手・導入してください。</li>
-  <li>本音源の購入によって、音源・キャラクターに関する著作権その他の権利が購入者に移転することはありません。</li>
-</ol>
-
-<h2 id="a2">第2条　許可される利用</h2>
-<p>利用者は、以下の用途で本音源を利用できます。</p>
-<ol>
-  <li>個人的な作品制作および鑑賞。</li>
-  <li>本音源を使用した楽曲・動画などの制作および公開。</li>
-  <li>YouTube、ニコニコ動画、SNSなどへの作品投稿。</li>
-  <li>投稿プラットフォームが提供する通常の広告収益化機能の利用。</li>
-  <li>ホラー、バトル、シリアス、ダークな世界観など、作品のジャンルや表現内容を問わない利用（ただし第4条に定めるR-18コンテンツを除きます）。</li>
-</ol>
-<p>いずれの場合も、本規約および適用される法令・プラットフォーム規約を遵守してください。</p>
-
-<h2 id="a3">第3条　商用利用</h2>
-<ol>
-  <li>第2条に定める通常の動画投稿・作品公開に伴う収益化は許可します。</li>
-  <li>本音源そのもの、または本音源を実質的に再取得できるデータの販売・配布は禁止します。</li>
-  <li>有料ゲーム、アプリ、広告、企業向けコンテンツなど、通常の投稿収益化を超える商用利用には、事前に制定者の許可が必要です。</li>
-</ol>
-
-<h2 id="a4">第4条　禁止事項</h2>
+<h2 id="ja-a1">第1条　利用条件</h2>
+<ol><li>本音源をダウンロードまたは利用することで、本音源やキャラクターに関する著作権その他の権利が利用者に移転することはありません。</li><li>利用者は、本規約、適用される法令、および作品を公開するプラットフォームの規約を守ってください。</li></ol>
+<h2 id="ja-a2">第2条　許可される利用</h2>
+<p>利用者は、本規約の範囲内で、以下のことができます。</p>
+<ol><li>個人的な作品の制作と鑑賞。</li><li>本音源を使用した楽曲・動画などの制作と公開。</li><li>YouTube、ニコニコ動画、SNSなどへの作品の投稿。</li><li>フワの二次創作（ファン活動）。グッズを販売する場合は第3条に従ってください。</li></ol>
+<h2 id="ja-a3">第3条　商用利用</h2>
+<p>楽曲以外の商用利用には、事前にキャラクター作者の許可が必要です。例として、次のものがあります。</p>
+<ol><li>広告への利用。</li><li>企業・作品などとのコラボレーション。</li><li>グッズの制作・販売（ファンメイドのグッズを販売する場合を含みます）。</li><li>その他の商品への利用。</li></ol>
+<h2 id="ja-a4">第4条　禁止事項</h2>
 <p>利用者は、以下の行為を行ってはなりません。</p>
-<ol>
-  <li><strong>R-18（成人向け）コンテンツへの利用。</strong>性的表現を主目的とする作品を含み、媒体・公開方法・配布方法を問いません。</li>
-  <li>本音源の無断再配布、転載、転売、譲渡、第三者への共有。</li>
-  <li>本音源のファイルを第三者がダウンロードできる状態で公開する行為。</li>
-  <li>本音源を素材集などに収録し、音源単体で再利用できる状態にして配布する行為。</li>
-  <li>制定者の許可なく、本音源をAIモデルの学習用データとして使用する行為。</li>
-  <li>本音源を用いて、VTuber・雅王とらい本人の発言や歌唱であると誤認させる行為（本人を装った告知・発言の捏造などを含みます）。</li>
-  <li>法令に違反する行為、第三者の権利を侵害する行為。</li>
-  <li>本規約に違反する目的で、音源の保護機能や利用制限を回避する行為。</li>
-</ol>
-<p>上記以外の表現内容については、本規約および法令・プラットフォーム規約の範囲内で自由にご利用いただけます。</p>
-
-<h2 id="a5">第5条　クレジット表記</h2>
-<p>作品を公開する際は、可能な範囲で以下の表記を推奨します。</p>
-<div class="credit">
-  <p>キャラクター：雅王とらい（Gao-Try）<br>
-  CV：雅王とらい<br>
-  音源・ソフト開発：yui2024</p>
+<ol><li>本音源の録音データやレンダリングした歌声を、AIの学習（Suno AIのように音楽全体を生成するAIを含みます）、声のクローン、声質変換に使用する行為。</li><li>NSFW（成人向けなど）コンテンツに声を使用する行為。</li><li>ヘイト（憎悪や差別）を扇動する目的で声を使用する行為。</li><li>詐欺を目的として声を使用する行為。</li><li>法令に違反する行為、およびこれらに類する悪質な行為に声を使用すること。</li><li>本音源が有料で配布される場合に、音源ファイルを再アップロードする、上書き録音する、または第三者に渡す行為。</li></ol>
+<h2 id="ja-a5">第5条　クレジット表記</h2>
+<ol><li>楽曲を公開する際は、他のバーチャルシンガーと同じように、フワの名前を表記することを強く推奨します（例：「ft.Fuwa」）。</li><li>作品のクレジット欄、ジャケット、MVでの表記も大歓迎です。</li></ol>
+<h2 id="ja-a6">第6条　権利について</h2>
+<ol><li>本音源およびキャラクター「フワ」に関する権利は、それぞれの正当な権利者に帰属します。</li></ol>
+<h2 id="ja-a7">第7条　免責事項</h2>
+<ol><li>作者は、本音源がすべての環境で正常に動作すること、または特定の品質や結果が得られることを保証しません。</li><li>利用者は、自身の作品を公開する際に、必要な権利の確認と法令の遵守を行ってください。</li><li>法令上認められる範囲で、作者は本音源の利用に起因する損害について責任を負いません。</li></ol>
+<h2 id="ja-a8">第8条　規約違反への対応</h2>
+<ol><li>本規約への違反が確認された場合、作者は利用の中止や公開物の削除など、必要な対応を求めることがあります。</li><li>重大な違反があった場合、作者は利用許諾を取り消すことがあります。</li><li>法令上認められる場合、違反行為によって生じた損害の賠償を請求することがあります。</li></ol>
+<h2 id="ja-a9">第9条　規約の変更</h2>
+<ol><li>作者は、必要に応じて本規約を変更できます。変更後の規約は本ページに掲載します。利用者に重大な不利益を与える変更については、適切な告知に努めます。</li></ol>
+<h2 id="ja-a10">第10条　お問い合わせ</h2>
+<ol><li>本規約や利用許可に関するお問い合わせは、キャラクター作者の指定する連絡先までご連絡ください。</li></ol>
 </div>
-<p>クレジット表記は必須ではありません。ただし、権利者や制作関係者について誤解を招く表記は禁止します。</p>
-
-<h2 id="a6">第6条　権利について</h2>
-<ol>
-  <li>本音源およびキャラクターに関する権利は、それぞれの正当な権利者に帰属します。</li>
-  <li>本音源の利用許諾は、雅王とらいのイラスト、立ち絵、3Dモデル、ロゴ、設定資料などの利用許諾を自動的に含むものではありません。これらの利用については、各権利者が定める条件に従ってください。</li>
-  <li>キャラクターボイス担当者である雅王とらいの名称、肖像、人格的利益などに関わる利用については、必要な許可を得てください。</li>
-</ol>
-
-<h2 id="a7">第7条　免責事項</h2>
-<ol>
-  <li>制定者は、本音源がすべての環境で正常に動作すること、または特定の品質・結果が得られることを保証しません。</li>
-  <li>利用者は、自身の作品公開に際して必要な権利確認および法令遵守を行うものとします。</li>
-  <li>法令上認められる範囲で、制定者は本音源の利用に起因する損害について責任を負いません。</li>
-</ol>
-
-<h2 id="a8">第8条　規約違反への対応</h2>
-<ol>
-  <li>本規約への違反が確認された場合、制定者は利用の中止や公開物の削除など、必要な対応を求めることがあります。</li>
-  <li>重大な違反があった場合、制定者は利用許諾を取り消すことがあります。</li>
-  <li>法令上認められる場合、違反行為によって生じた損害について賠償を請求することがあります。</li>
-</ol>
-
-<h2 id="a9">第9条　規約の変更</h2>
-<p>制定者は、必要に応じて本規約を変更できます。変更後の規約は、制定者が指定する公開場所に掲載します。利用者に重大な不利益を与える変更については、適切な告知や経過措置を設けるよう努めます。</p>
-
-<h2 id="a10">第10条　お問い合わせ</h2>
-<p>本規約や本音源の利用許諾に関するお問い合わせは、制定者 yui2024 の指定する連絡先までご連絡ください。</p>
-<div class="sign">
-  <p>制定者：yui2024</p>
-  <p>対象キャラクター：雅王とらい（Gao-Try）</p>
-  <p>キャラクターボイス：雅王とらい</p>
+<div class="doc" id="doc-en" lang="en">
+<h1>Fuwa Voicebank Terms of Use</h1>
+<div class="meta" data-l="en"></div>
+<p>These terms set out the conditions for using the voicebank of the character &quot;Fuwa&quot; (the &quot;Voicebank&quot;). By downloading or using the Voicebank, you agree to these terms.</p>
+<div class="summary"><p>Quick summary (see the articles below for the full conditions)</p><ul>
+<li><span class="tag ok">OK</span>Making and publishing songs and videos; fan works</li>
+<li><span class="tag ask">Ask first</span>Commercial use other than songs (ads, collaborations, merchandise, etc.) needs the character author&#x27;s permission</li>
+<li><span class="tag ng">NG</span>Training AI (including music generators), voice cloning or voice conversion</li>
+<li><span class="tag ng">NG</span>NSFW content, inciting hate, fraud, illegal acts and the like</li>
+<li><span class="tag ng">NG</span>Re-uploading, overwriting or passing on files of a paid Voicebank</li>
+</ul></div><ul class="toc">
+<li><a href="#en-a1">Article 1　Conditions of use</a></li>
+<li><a href="#en-a2">Article 2　Permitted uses</a></li>
+<li><a href="#en-a3">Article 3　Commercial use</a></li>
+<li><a href="#en-a4">Article 4　Prohibited acts</a></li>
+<li><a href="#en-a5">Article 5　Credit</a></li>
+<li><a href="#en-a6">Article 6　Rights</a></li>
+<li><a href="#en-a7">Article 7　Disclaimer</a></li>
+<li><a href="#en-a8">Article 8　Violations</a></li>
+<li><a href="#en-a9">Article 9　Changes to these terms</a></li>
+<li><a href="#en-a10">Article 10　Contact</a></li>
+</ul>
+<h2 id="en-a1">Article 1　Conditions of use</h2>
+<ol><li>Downloading or using the Voicebank does not transfer any copyright or other rights in the Voicebank or the character to you.</li><li>You must follow these terms, applicable law, and the rules of any platform where you publish your work.</li></ol>
+<h2 id="en-a2">Article 2　Permitted uses</h2>
+<p>Within these terms, you may:</p>
+<ol><li>Create and enjoy works for personal use.</li><li>Create and publish songs, videos and other works using the Voicebank.</li><li>Post your works to YouTube, Niconico, social media and similar services.</li><li>Create fan works of Fuwa. To sell merchandise, follow Article 3.</li></ol>
+<h2 id="en-a3">Article 3　Commercial use</h2>
+<p>Commercial use other than songs requires the character author&#x27;s permission in advance. Examples include:</p>
+<ol><li>Use in advertising.</li><li>Collaborations with companies, works or other projects.</li><li>Making and selling merchandise (including fan-made merchandise for sale).</li><li>Use in other products.</li></ol>
+<h2 id="en-a4">Article 4　Prohibited acts</h2>
+<p>You must not:</p>
+<ol><li>Use recordings or rendered vocals from the Voicebank to train AI (including AI that generates entire songs, such as Suno AI), to clone a voice, or for voice conversion.</li><li>Use the voice in NSFW (adult or otherwise not safe for work) content.</li><li>Use the voice to incite hatred or discrimination.</li><li>Use the voice for fraud.</li><li>Use the voice for illegal acts or similarly harmful purposes.</li><li>If the Voicebank is distributed for a fee, re-upload its files, record over them, or give them to a third party.</li></ol>
+<h2 id="en-a5">Article 5　Credit</h2>
+<ol><li>When releasing a song, we strongly recommend crediting Fuwa, as is customary for other virtual singers (for example, &quot;ft.Fuwa&quot;).</li><li>Credits in the description or end roll, on the cover art and in the music video are very welcome.</li></ol>
+<h2 id="en-a6">Article 6　Rights</h2>
+<ol><li>Rights in the Voicebank and the character &quot;Fuwa&quot; belong to their respective rightful holders.</li></ol>
+<h2 id="en-a7">Article 7　Disclaimer</h2>
+<ol><li>The author does not guarantee that the Voicebank will work in every environment or produce any particular quality or result.</li><li>When publishing your work, you are responsible for checking the necessary rights and complying with the law.</li><li>To the extent permitted by law, the author is not liable for damages arising from use of the Voicebank.</li></ol>
+<h2 id="en-a8">Article 8　Violations</h2>
+<ol><li>If a violation is found, the author may ask you to stop using the Voicebank, remove published works, or take other necessary steps.</li><li>For serious violations, the author may revoke your permission to use the Voicebank.</li><li>Where permitted by law, the author may claim compensation for damage caused by a violation.</li></ol>
+<h2 id="en-a9">Article 9　Changes to these terms</h2>
+<ol><li>The author may change these terms when necessary. The updated terms will be posted on this page. The author will try to give appropriate notice of changes that significantly disadvantage users.</li></ol>
+<h2 id="en-a10">Article 10　Contact</h2>
+<ol><li>For questions about these terms or permission requests, please use the contact method designated by the character author.</li></ol>
 </div>
-
-<h2 id="links">関連リンク</h2>
-<div class="links">
-  <p>ARIA SVS ソフト本体：<a href="https://yui2024.booth.pm/items/8263608" target="_blank" rel="noopener noreferrer">https://yui2024.booth.pm/items/8263608</a></p>
-  <!-- 販売ページのURLが決まったら、下の2か所の「#」とURL表記を差し替えてください -->
-  <p>本音源の配布・購入ページ：<a href="#" target="_blank" rel="noopener noreferrer">（販売ページURLを記載）</a></p>
+<div class="doc" id="doc-ru" lang="ru">
+<h1>Условия использования войсбанка Фува (Fuwa)</h1>
+<div class="meta" data-l="ru"></div>
+<p>Настоящие условия определяют порядок использования войсбанка персонажа «Фува (Fuwa)» (далее «Войсбанк»). Скачивая или используя Войсбанк, вы соглашаетесь с этими условиями.</p>
+<div class="summary"><p>Кратко (полные условия см. в пунктах ниже)</p><ul>
+<li><span class="tag ok">Можно</span>Создание и публикация песен и видео, фанатское творчество</li>
+<li><span class="tag ask">Согласовать</span>Коммерческое использование помимо песен (реклама, коллаборации, мерч и т. п.) согласуется с автором персонажа</li>
+<li><span class="tag ng">Нельзя</span>Обучение нейросетей (в том числе генерирующих музыку), клонирование и преобразование голоса</li>
+<li><span class="tag ng">Нельзя</span>NSFW, разжигание ненависти, мошенничество, нарушение закона и подобное</li>
+<li><span class="tag ng">Нельзя</span>Перезаливка, перезапись и передача файлов платного Войсбанка</li>
+</ul></div><ul class="toc">
+<li><a href="#ru-a1">Пункт 1　Общие условия</a></li>
+<li><a href="#ru-a2">Пункт 2　Разрешённое использование</a></li>
+<li><a href="#ru-a3">Пункт 3　Коммерческое использование</a></li>
+<li><a href="#ru-a4">Пункт 4　Запрещено</a></li>
+<li><a href="#ru-a5">Пункт 5　Указание авторства</a></li>
+<li><a href="#ru-a6">Пункт 6　Права</a></li>
+<li><a href="#ru-a7">Пункт 7　Отказ от ответственности</a></li>
+<li><a href="#ru-a8">Пункт 8　Нарушение условий</a></li>
+<li><a href="#ru-a9">Пункт 9　Изменение условий</a></li>
+<li><a href="#ru-a10">Пункт 10　Контакты</a></li>
+</ul>
+<h2 id="ru-a1">Пункт 1　Общие условия</h2>
+<ol><li>Скачивание или использование Войсбанка не передаёт вам авторские и иные права на Войсбанк или персонажа.</li><li>Пользователь обязан соблюдать настоящие условия, применимое законодательство и правила площадок, на которых публикует свои работы.</li></ol>
+<h2 id="ru-a2">Пункт 2　Разрешённое использование</h2>
+<p>В рамках настоящих условий вы можете:</p>
+<ol><li>Создавать произведения для личного пользования.</li><li>Создавать и публиковать песни, видео и другие работы с использованием Войсбанка.</li><li>Размещать свои работы на YouTube, Niconico, в социальных сетях и т. п.</li><li>Заниматься фанатским творчеством по Фуве. Продажа мерча регулируется пунктом 3.</li></ol>
+<h2 id="ru-a3">Пункт 3　Коммерческое использование</h2>
+<p>Коммерческое использование помимо песен требует предварительного согласования с автором персонажа. Например:</p>
+<ol><li>Использование в рекламе.</li><li>Коллаборации с компаниями, проектами и т. п.</li><li>Производство и продажа мерча (включая фанатский мерч на продажу).</li><li>Использование в других товарах.</li></ol>
+<h2 id="ru-a4">Пункт 4　Запрещено</h2>
+<p>Пользователю запрещается:</p>
+<ol><li>Использовать записи и рендеры вокала Войсбанка для обучения нейросетей (включая полностью генерирующие музыку, такие как Suno AI), клонирования или преобразования голоса.</li><li>Использовать голос в NSFW-контенте.</li><li>Использовать голос для разжигания ненависти.</li><li>Использовать голос для мошенничества.</li><li>Использовать голос для нарушения закона и других подобных недобросовестных целей.</li><li>Если Войсбанк распространяется платно: перезаливать, перезаписывать или передавать его файлы.</li></ol>
+<h2 id="ru-a5">Пункт 5　Указание авторства</h2>
+<ol><li>При выпуске песен очень желательно указывать Фуву, как это принято с другими виртуальными певцами (например, «ft.Fuwa»).</li><li>Очень приветствуется указание в титрах, на обложке и в клипе.</li></ol>
+<h2 id="ru-a6">Пункт 6　Права</h2>
+<ol><li>Права на Войсбанк и персонажа «Фува» принадлежат соответствующим законным правообладателям.</li></ol>
+<h2 id="ru-a7">Пункт 7　Отказ от ответственности</h2>
+<ol><li>Автор не гарантирует работу Войсбанка в любой среде и получение определённого качества или результата.</li><li>При публикации своих работ пользователь сам проверяет наличие необходимых прав и соблюдает законодательство.</li><li>В пределах, допускаемых законом, автор не несёт ответственности за ущерб, возникший в связи с использованием Войсбанка.</li></ol>
+<h2 id="ru-a8">Пункт 8　Нарушение условий</h2>
+<ol><li>При обнаружении нарушения автор может потребовать прекратить использование, удалить опубликованные материалы или принять другие необходимые меры.</li><li>При серьёзном нарушении автор может отозвать разрешение на использование.</li><li>В случаях, предусмотренных законом, автор может потребовать возмещения ущерба, причинённого нарушением.</li></ol>
+<h2 id="ru-a9">Пункт 9　Изменение условий</h2>
+<ol><li>Автор может при необходимости изменять условия. Новая редакция публикуется на этой странице. Об изменениях, существенно ухудшающих положение пользователей, автор постарается уведомить заранее.</li></ol>
+<h2 id="ru-a10">Пункт 10　Контакты</h2>
+<ol><li>По вопросам об условиях и для согласования используйте способ связи, указанный автором персонажа.</li></ol>
 </div>
-
+<div class="doc" id="doc-zh" lang="zh-CN">
+<h1>Fuwa 声库使用条款</h1>
+<div class="meta" data-l="zh"></div>
+<p>本条款规定角色“Fuwa”的声库（以下简称“本声库”）的使用条件。下载或使用本声库，即表示您同意本条款。</p>
+<div class="summary"><p>简要说明（完整条件请参阅下列条文）</p><ul>
+<li><span class="tag ok">可以</span>制作并发布歌曲和视频、同人创作</li>
+<li><span class="tag ask">需许可</span>歌曲以外的商业使用（广告、联动、周边等）须经角色作者许可</li>
+<li><span class="tag ng">禁止</span>用于 AI 训练（包括音乐生成 AI）、声音克隆或变声转换</li>
+<li><span class="tag ng">禁止</span>用于 NSFW、煽动仇恨、诈骗、违法等行为</li>
+<li><span class="tag ng">禁止</span>转传、覆盖录音或转交付费版声库文件</li>
+</ul></div><ul class="toc">
+<li><a href="#zh-a1">第1条　使用条件</a></li>
+<li><a href="#zh-a2">第2条　允许的使用</a></li>
+<li><a href="#zh-a3">第3条　商业使用</a></li>
+<li><a href="#zh-a4">第4条　禁止事项</a></li>
+<li><a href="#zh-a5">第5条　署名</a></li>
+<li><a href="#zh-a6">第6条　权利归属</a></li>
+<li><a href="#zh-a7">第7条　免责声明</a></li>
+<li><a href="#zh-a8">第8条　违反条款的处理</a></li>
+<li><a href="#zh-a9">第9条　条款变更</a></li>
+<li><a href="#zh-a10">第10条　联系方式</a></li>
+</ul>
+<h2 id="zh-a1">第1条　使用条件</h2>
+<ol><li>下载或使用本声库，并不使用户取得本声库或角色的著作权及其他权利。</li><li>用户应遵守本条款、适用法律以及发布作品的平台规则。</li></ol>
+<h2 id="zh-a2">第2条　允许的使用</h2>
+<p>在本条款范围内，用户可以：</p>
+<ol><li>制作并欣赏个人作品。</li><li>使用本声库制作并发布歌曲、视频等作品。</li><li>将作品投稿至 YouTube、Niconico、社交网络等。</li><li>进行 Fuwa 的同人创作。销售周边时请遵守第3条。</li></ol>
+<h2 id="zh-a3">第3条　商业使用</h2>
+<p>歌曲以外的商业使用须事先取得角色作者的许可。例如：</p>
+<ol><li>用于广告。</li><li>与企业、作品等进行联动。</li><li>制作和销售周边（包括用于销售的同人周边）。</li><li>用于其他商品。</li></ol>
+<h2 id="zh-a4">第4条　禁止事项</h2>
+<p>用户不得：</p>
+<ol><li>将本声库的录音数据或渲染出的歌声用于 AI 训练（包括 Suno AI 等整曲生成 AI）、声音克隆或变声转换。</li><li>将声音用于 NSFW（不适宜公开场合）内容。</li><li>将声音用于煽动仇恨或歧视。</li><li>将声音用于诈骗。</li><li>将声音用于违法行为及类似的恶意目的。</li><li>在本声库付费发布的情况下，转传、覆盖录音或向第三方提供声库文件。</li></ol>
+<h2 id="zh-a5">第5条　署名</h2>
+<ol><li>发布歌曲时，强烈建议像对待其他虚拟歌手一样标注 Fuwa（例如“ft.Fuwa”）。</li><li>非常欢迎在制作名单、封面和 MV 中标注。</li></ol>
+<h2 id="zh-a6">第6条　权利归属</h2>
+<ol><li>本声库及角色“Fuwa”的相关权利归各自的合法权利人所有。</li></ol>
+<h2 id="zh-a7">第7条　免责声明</h2>
+<ol><li>作者不保证本声库在所有环境中均能正常运行，也不保证达到特定的质量或效果。</li><li>用户发布作品时，应自行确认所需权利并遵守法律。</li><li>在法律允许的范围内，作者对因使用本声库产生的损害不承担责任。</li></ol>
+<h2 id="zh-a8">第8条　违反条款的处理</h2>
+<ol><li>如发现违反本条款，作者可要求停止使用、删除已发布内容或采取其他必要措施。</li><li>如有严重违反，作者可撤销使用许可。</li><li>在法律允许的情况下，作者可就违规造成的损害请求赔偿。</li></ol>
+<h2 id="zh-a9">第9条　条款变更</h2>
+<ol><li>作者可根据需要修改本条款。修改后的条款将发布于本页面。对用户有重大不利影响的变更，作者将尽力适当告知。</li></ol>
+<h2 id="zh-a10">第10条　联系方式</h2>
+<ol><li>有关本条款或使用许可的咨询，请通过角色作者指定的联系方式联系。</li></ol>
 </div>
+</div>
+<script>
+// 公開情報: 値を入れた項目だけがページ上部に表示されます
+const INFO = { date: "", author: "", contact: "", downloadUrl: "" };
+const LABELS = {"ja": {"date": "制定日", "author": "制定者", "contact": "連絡先", "dl": "配布ページ", "title": "フワ（Fuwa）ボイス音源 利用規約"}, "en": {"date": "Effective date", "author": "Issued by", "contact": "Contact", "dl": "Download page", "title": "Fuwa Voicebank Terms of Use"}, "ru": {"date": "Дата вступления в силу", "author": "Составитель", "contact": "Связь", "dl": "Страница загрузки", "title": "Условия использования войсбанка Фува (Fuwa)"}, "zh": {"date": "制定日期", "author": "制定者", "contact": "联系方式", "dl": "发布页面", "title": "Fuwa 声库使用条款"}};
+
+document.querySelectorAll(".meta").forEach(function (box) {
+  const t = LABELS[box.dataset.l];
+  [["date", INFO.date], ["author", INFO.author], ["contact", INFO.contact], ["dl", INFO.downloadUrl]].forEach(function (row) {
+    if (!row[1]) return;
+    const p = document.createElement("p");
+    p.textContent = t[row[0]] + ": ";
+    if (row[0] === "dl" && /^https?:\/\//.test(row[1])) {
+      const a = document.createElement("a");
+      a.href = row[1]; a.textContent = row[1]; a.target = "_blank"; a.rel = "noopener noreferrer";
+      p.appendChild(a);
+    } else {
+      p.appendChild(document.createTextNode(row[1]));
+    }
+    box.appendChild(p);
+  });
+});
+
+function show(lang) {
+  document.querySelectorAll(".doc").forEach(function (d) { d.classList.toggle("on", d.id === "doc-" + lang); });
+  document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+  document.title = LABELS[lang].title;
+}
+document.querySelectorAll(".langs button").forEach(function (b) {
+  b.addEventListener("click", function () {
+    show(b.dataset.lang);
+    try { localStorage.setItem("fuwa-lang", b.dataset.lang); } catch (e) {}
+  });
+});
+let start = null;
+const fromHash = location.hash.match(/^#(ja|en|ru|zh)-/);
+if (fromHash) start = fromHash[1];
+if (!start) { try { start = localStorage.getItem("fuwa-lang"); } catch (e) {} }
+if (!LABELS[start]) start = (navigator.language || "ja").slice(0, 2);
+show(LABELS[start] ? start : "en");
+</script>
 </body>
 </html>
